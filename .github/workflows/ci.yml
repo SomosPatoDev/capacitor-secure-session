@@ -19,3 +19,13 @@ jobs:
           java-version: '21'
       - run: ./scripts/test-jvm.sh
       - run: npm pack --dry-run
+
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: xcodebuild -list
+      - name: Test on a simulator
+        run: |
+          device=$(xcrun simctl list devices available | grep -m1 -oE 'iPhone [^(]+' | sed 's/ *$//')
+          xcodebuild test -scheme CapacitorSecureSession -destination "platform=iOS Simulator,name=$device"
