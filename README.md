@@ -11,7 +11,7 @@ thing: keep small strings encrypted, and fail loudly when that isn't possible.
 ## Install
 
 ```bash
-npm install github:SomosPatoDev/capacitor-secure-session#v0.2.0
+npm install @somospatodev/capacitor-secure-session
 npx cap sync
 ```
 
