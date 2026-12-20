@@ -1,0 +1,42 @@
+{
+  "name": "@somospatodev/capacitor-secure-session",
+  "version": "0.1.0",
+  "description": "Capacitor plugin to store auth sessions encrypted with the Android Keystore, with no plaintext fallback.",
+  "license": "MIT",
+  "author": "Patodev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SomosPatoDev/capacitor-secure-session.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SomosPatoDev/capacitor-secure-session/issues"
+  },
+  "homepage": "https://github.com/SomosPatoDev/capacitor-secure-session#readme",
+  "keywords": [
+    "capacitor",
+    "capacitor-plugin",
+    "android",
+    "keystore",
+    "secure-storage",
+    "session",
+    "supabase"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "module": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "android/build.gradle",
+    "android/src/main/"
+  ],
+  "capacitor": {
+    "android": {
+      "src": "android"
+    }
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=9.0.0"
+  }
+}
