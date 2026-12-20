@@ -102,7 +102,8 @@ cd android && ./gradlew :somospatodev-capacitor-secure-session:testDebugUnitTest
 
 The Keystore itself is only available on a device or emulator.
 
-On macOS, `KeychainStoreTests` run on an iOS simulator:
+On macOS, `KeychainStoreTests` run on an iOS simulator against an in-memory keychain (a test bundle without a host
+app has no Keychain access):
 
 ```bash
 xcodebuild test -scheme CapacitorSecureSession -destination 'platform=iOS Simulator,name=iPhone 16'
